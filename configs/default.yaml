@@ -1,0 +1,23 @@
+data:
+  root_dir: data/
+  image_height: 128
+  image_width: 512
+  synthetic_dir: data/synthetic_v1
+  augmentation:
+    preset: synthetic_pretrain
+  train_val_split: 0.95
+  num_workers: 4
+
+model:
+  name: baseline_cnn
+  hidden_dim: 256
+
+training:
+  batch_size: 32
+  lr: 1.0e-4
+  max_epochs: 100
+  device: cuda
+
+inference:
+  checkpoint: outputs/best.pt
+  beam_size: 5

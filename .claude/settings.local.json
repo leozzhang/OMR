@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(uv --version)",
+      "Bash(python3.11 --version)",
+      "Bash(python3.11 *)",
+      "Bash(where libcairo-2.dll)",
+      "Read(//c/Program Files/GTK3-Runtime Win64/bin/**)",
+      "Read(//c/msys64/mingw64/bin/**)",
+      "Read(//c/gtk/bin/**)",
+      "Bash(where inkscape *)",
+      "Bash(where magick *)",
+      "Bash(where convert *)",
+      "Bash(where msedge *)",
+      "Read(//c/Program Files \\(x86\\)/Microsoft/Edge/Application/**)",
+      "Bash(where chrome *)"
+    ]
+  }
+}
