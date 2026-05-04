@@ -23,6 +23,8 @@ dependencies = [
     "matplotlib>=3.7",
     "playwright>=1.40",
     "pymupdf>=1.23",
+    "editdistance>=0.6",
+    "mung>=1.2",
 ]
 
 [project.optional-dependencies]

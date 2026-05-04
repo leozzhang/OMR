@@ -1,0 +1,24 @@
+data:
+  synthetic_dir: data/synthetic_v1
+  augmentation: { preset: synthetic_pretrain }
+  train_val_split: 0.95
+  num_workers: 4
+  batch_size: 32
+model:
+  lstm_hidden: 256
+  lstm_layers: 2
+  dropout: 0.1
+training:
+  epochs: 50
+  lr: 3.0e-4
+  weight_decay: 1.0e-4
+  grad_clip: 1.0
+  warmup_steps: 500
+  use_amp: true
+  log_every_steps: 50
+  val_every_epochs: 1
+  seed: 42
+output:
+  run_name: baseline_v1
+  ckpt_dir: outputs/checkpoints
+  tb_dir: runs
