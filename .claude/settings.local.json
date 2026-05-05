@@ -39,7 +39,12 @@
       "Bash(.venv/Scripts/python.exe -u scripts/eval.py --ckpt outputs/checkpoints/baseline_v1/best.pt --dataset data/synthetic_v1 --n 500)",
       "Bash(.venv/Scripts/python.exe -c \"import mung; print\\(mung.__version__\\)\")",
       "Bash(.venv/Scripts/python.exe -u scripts/train.py --config configs/train_baseline.yaml --smoke)",
-      "Bash(.venv/Scripts/python.exe -u scripts/explore_muscima.py)"
+      "Bash(.venv/Scripts/python.exe -u scripts/explore_muscima.py)",
+      "Bash(.venv/Scripts/python.exe scripts/explore_muscima.py)",
+      "Bash(.venv/Scripts/python.exe -m pytest tests/test_muscima_to_tokens.py -v)",
+      "Bash(.venv/Scripts/python.exe scripts/ingest_muscima.py --out_dir data/muscima_v1 --debug_first_n 12)",
+      "Bash(.venv/Scripts/python.exe -m pytest tests/test_muscima_to_tokens.py -q)",
+      "Bash(.venv/Scripts/python.exe scripts/ingest_muscima.py --out_dir data/muscima_v1 --full)"
     ]
   }
 }
